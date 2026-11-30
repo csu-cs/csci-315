@@ -9,16 +9,16 @@ See [the syllabus](/syllabus#tentative-weekly-schedule) for the deadline.
 
 This exam shall have 2 sections, each worth 50%:
 
-1.  a GitHub/Auto-Grader with multiple problems and
+1.  a GitHub/Auto-Grader with four programming problems (the lowest scoring problem will be dropped) and
 
-2.  a Blackboard section.
+2.  a Blackboard section with short answer and essay questions.
 
 Both sections will be timed and cannot be paused. Blackboard will allow you to
 reconnect if you lose your connection. Each Auto-Graded problem will have a
 separate time limit, as stated in its instructions.
 
 The final will consist of programming problems and stepping through the
-iterations of algorithms (showing the state at each step). Big O will also be a
+iterations of algorithms (showing the state at each step). Big-O will also be a
 significant topic during your final. Your Auto-Grader grade is based on the
 percentage of passing test cases.
 
@@ -40,12 +40,12 @@ Included Topics
         +   B-tree
         +   Quadtree
 
-    -   Hash Table implemented via Chaining and Linear Probing: (a.k.a., 
+    -   Hash Table implemented via Chaining and Linear Probing: (a.k.a.,
         Unordered Set, Unordered Map)
 
     -   Graph (Adjacency List, Adjacency Matrix)
         +   Types: Directed, Undirected, Simple (no loops or parallel edges),
-            and Strongly-Connected (all vertices are connected)
+            and strongly connected (all vertices are connected)
 
 2.  **Algorithms**:
 

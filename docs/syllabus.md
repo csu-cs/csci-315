@@ -278,7 +278,7 @@ you talk to me **beforehand**.
 -   **NEVER** use an AI tool to generate code for use in an assignment or exam
     without explicit permission from the instructor for that particular task. As
     an example, Visual Studio Code extensions that generate code (like GitHub 
-    Copile, Tabnine, and Cody) are prohibited.  
+    Copilot, Tabnine, and Cody) are prohibited.  
     **You may** use AI to help explain concepts or study before exams, 
     but not for any use for planning, debugging, developing, or any other use 
     for assignments, exams, or other assessments.
