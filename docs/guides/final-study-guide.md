@@ -88,3 +88,24 @@ questions. The format will be very similar.
 I have provided an example problem in the `exam2-0/` directory that you can try
 before starting the real exam problems. Use it to understand the procedure
 before you focus on problem-solving when timed.
+
+
+Disabling AI on Your Computer
+-----------------------------
+
+If the `start.sh` won't work because it says you are using Copilot (or other AI), try adding these settings to your VSCodium config file. To access this file, select the Preferences: Open User Settings (JSON) command in the Command Palette (Ctrl+Shift+P).
+
+```json
+"chat.disableAIFeatures":true,
+"chat.agent.enabled": false,
+"terminal.integrated.initialHint": false,
+"terminal.integrated.shellIntegration.enabled": false,
+```
+
+Also, try this command in your Linux terminal:
+
+```shell
+killall -r 'copilot.*'
+```
+
+If you are still stuck, let me know.
